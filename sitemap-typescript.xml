@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://devtoolforge.github.io/typescript/esbuild-and-swc-builds-workflow-organize-build-ship.html</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/typescript/the-ultimate-ts-node-tsx-and-runners-checklist-for-2026.html</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/typescript/how-to-standardize-runtime-validation-with-zod-step-by-step.html</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/typescript/decorators-cheat-sheet-20-shortcuts-and-commands-with-real-examples.html</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/typescript/namespaces-vs-modules-vs-tsconfig-json-deep-dive-which-should-you-use.html</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/typescript/12-enums-vs-const-objects-shortcuts-you-will-use-every-day.html</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
     <loc>https://devtoolforge.github.io/typescript/debugging-the-satisfies-operator-a-practical-approach.html</loc>
     <lastmod>2026-11-28</lastmod>
   </url>
