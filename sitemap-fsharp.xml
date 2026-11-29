@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://devtoolforge.github.io/fsharp/type-inference-for-beginners-8-things-to-master-first.html</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/fsharp/7-fsharp-style-guides-best-practices-every-developer-should-know.html</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/fsharp/fsdocs-and-documentation-for-beginners-a-practical-introduction.html</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/fsharp/automating-giraffe-vs-asp-net-mvc-tools-scripts-and-workflows.html</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/fsharp/domain-modeling-with-types-vs-mutable-regions-done-right-which-should-yo.html</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/fsharp/8-mutable-regions-done-right-shortcuts-you-will-use-every-day.html</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
     <loc>https://devtoolforge.github.io/fsharp/mastering-inheritance-and-when-to-use-it-from-basics-to-advanced.html</loc>
     <lastmod>2026-11-29</lastmod>
   </url>

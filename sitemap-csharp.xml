@@ -1,6 +1,34 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://devtoolforge.github.io/csharp/interpolated-string-handlers-demystified-with-real-world-examples-with-r.html</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/the-smart-way-to-debug-dynamic-vs-object.html</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/nameof-and-expressions-in-c-setup-tips-and-workflows.html</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/string-handling-from-first-steps-to-production.html</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/exception-handling-strategy-for-students-a-practical-introduction-with-r.html</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/task-scheduling-patterns-vs-spans-in-practice-which-should-you-use.html</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/scaling-threading-and-locks-for-large-projects-with-real-examples.html</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
     <loc>https://devtoolforge.github.io/csharp/scaling-idisposable-and-using-for-large-projects.html</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
