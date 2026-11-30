@@ -1,6 +1,54 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://devtoolforge.github.io/csharp/getting-started-with-spans-in-practice.html</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/mastering-the-field-keyword-from-basics-to-advanced.html</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/extension-members-workflow-organize-build-ship-with-real-examples.html</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/top-level-statements-setup-configuration-and-optimization-with-real-exam.html</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/global-usings-a-complete-guide-for-2026.html</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/advanced-required-members-techniques-for-2026.html</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/advanced-switch-expressions-techniques-for-2026.html</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/primary-constructors-setup-configuration-and-optimization.html</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/getting-started-with-records-in-c.html</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/migrating-language-versions-setup-configuration-and-optimization-with-re.html</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/operator-overloading-wisely-performance-tuning-practical-tips-that-work.html</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/7-pattern-based-using-and-disposal-best-practices-every-developer-should.html</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
     <loc>https://devtoolforge.github.io/csharp/interpolated-string-handlers-demystified-with-real-world-examples-with-r.html</loc>
     <lastmod>2026-11-30</lastmod>
   </url>
