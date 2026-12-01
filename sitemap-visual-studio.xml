@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://devtoolforge.github.io/visual-studio/advanced-the-immediate-window-techniques-for-2026.html</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/visual-studio/advanced-data-tips-and-watch-windows-techniques-for-2026.html</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/visual-studio/breakpoints-a-complete-guide-for-2026.html</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/visual-studio/upgrade-projects-safely-pitfalls-what-the-docs-don-t-tell-you.html</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/visual-studio/command-line-builds-workflow-organize-build-ship.html</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/visual-studio/settings-sync-pitfalls-what-the-docs-don-t-tell-you-with-real-examples.html</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
     <loc>https://devtoolforge.github.io/visual-studio/diagnostic-tools-window-vs-find-in-files-and-go-to-which-should-you-use.html</loc>
     <lastmod>2026-11-30</lastmod>
   </url>

@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://devtoolforge.github.io/csharp/idisposable-and-using-anatomy-how-the-pieces-fit-together.html</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/ref-struct-and-readonly-struct-troubleshooting-12-fixes-for-everyday-pro.html</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/attributes-and-reflection-for-beginners-a-practical-introduction.html</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/linq-best-practices-troubleshooting-15-fixes-for-everyday-problems.html</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/iasyncenumerable-anatomy-how-the-pieces-fit-together.html</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/async-await-done-right-the-missing-manual.html</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
     <loc>https://devtoolforge.github.io/csharp/getting-started-with-spans-in-practice.html</loc>
     <lastmod>2026-11-30</lastmod>
   </url>

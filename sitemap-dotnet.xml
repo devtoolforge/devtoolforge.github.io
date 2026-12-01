@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://devtoolforge.github.io/dotnet/common-source-generators-mistakes-and-how-to-fix-them-with-real-examples.html</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/dotnet/benchmarking-with-benchmarkdotnet-for-beginners-8-things-to-master-first.html</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/dotnet/xunit-testing-patterns-for-beginners-12-things-to-master-first.html</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/dotnet/dotnet-cli-essentials-explained-what-it-is-and-how-it-works.html</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/dotnet/5-ways-to-modernize-side-by-side-runtimes-faster-with-real-examples.html</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/dotnet/roll-forward-behavior-security-and-reliability-best-practices-with-real.html</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
     <loc>https://devtoolforge.github.io/dotnet/scaling-dockerizing-dotnet-apps-for-large-projects.html</loc>
     <lastmod>2026-11-30</lastmod>
   </url>
