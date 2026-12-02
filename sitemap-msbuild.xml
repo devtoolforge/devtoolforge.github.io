@@ -1,6 +1,54 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://devtoolforge.github.io/msbuild/20-ways-to-learn-directory-build-targets-faster.html</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/msbuild/advanced-directory-build-props-techniques-for-2026.html</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/msbuild/what-s-new-in-dependson-targets-for-2026.html</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/msbuild/how-to-master-item-transforms-and-batching-step-by-step.html</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/msbuild/practical-conditions-for-everyday-msbuild-work.html</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/msbuild/common-evaluation-vs-execution-mistakes-and-how-to-fix-them.html</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/msbuild/targets-from-first-steps-to-production.html</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/msbuild/8-items-best-practices-every-developer-should-know.html</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/msbuild/properties-anatomy-how-the-pieces-fit-together.html</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/msbuild/how-to-automate-building-legacy-projects-step-by-step.html</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/msbuild/msbuild-in-ci-pipelines-for-beginners-15-things-to-master-first.html</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/msbuild/sourcelink-and-embedded-pdbs-essentials-20-tips-that-save-hours.html</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
     <loc>https://devtoolforge.github.io/msbuild/continuousintegrationbuild-property-pitfalls-what-the-docs-don-t-tell-yo.html</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
