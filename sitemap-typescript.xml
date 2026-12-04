@@ -1,6 +1,58 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://devtoolforge.github.io/typescript/mapped-types-in-typescript-setup-tips-and-workflows.html</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/typescript/conditional-types-essentials-12-tips-that-save-hours.html</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/typescript/scaling-generics-for-large-projects.html</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/typescript/module-resolution-for-desktop-developers-a-practical-introduction.html</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/typescript/strict-mode-flags-essentials-5-tips-that-save-hours.html</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/typescript/10-ways-to-master-tsconfig-json-deep-dive-faster.html</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/typescript/how-to-troubleshoot-compiler-performance-step-by-step.html</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/typescript/typing-promises-and-async-demystified-with-real-world-examples.html</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/typescript/jsdoc-checkjs-in-javascript-in-typescript-setup-tips-and-workflows.html</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/typescript/migrating-js-to-ts-gradually-explained-what-it-is-and-how-it-works-with.html</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/typescript/5-nouncheckedindexedaccess-best-practices-every-developer-should-know.html</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/typescript/exactoptionalpropertytypes-demystified-with-real-world-examples.html</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/typescript/declaration-emit-essentials-7-tips-that-save-hours.html</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
     <loc>https://devtoolforge.github.io/typescript/incremental-builds-cheat-sheet-12-shortcuts-and-commands.html</loc>
     <lastmod>2026-12-04</lastmod>
   </url>
