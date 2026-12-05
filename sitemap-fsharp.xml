@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://devtoolforge.github.io/fsharp/understanding-async-workflows-a-practical-deep-dive.html</loc>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/fsharp/how-to-learn-records-step-by-step.html</loc>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/fsharp/results-over-exceptions-cheat-sheet-5-shortcuts-and-commands.html</loc>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/fsharp/pattern-matching-health-check-audit-and-improve-your-setup-with-real-exa.html</loc>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/fsharp/immutability-by-default-anatomy-how-the-pieces-fit-together.html</loc>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/fsharp/migrating-utilities-from-csharp-for-beginners-5-things-to-master-first.html</loc>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
     <loc>https://devtoolforge.github.io/fsharp/fsharp-style-guides-for-beginners-8-things-to-master-first.html</loc>
     <lastmod>2026-12-05</lastmod>
   </url>
