@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://devtoolforge.github.io/aspnet-core/common-https-and-hsts-mistakes-and-how-to-fix-them.html</loc>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/aspnet-core/tag-helpers-and-view-components-security-and-reliability-best-practices-x.html</loc>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/aspnet-core/grpc-in-asp-net-core-troubleshooting-10-fixes-for-everyday-problems.html</loc>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/aspnet-core/api-versioning-cheat-sheet-12-shortcuts-and-commands.html</loc>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/aspnet-core/the-smart-way-to-learn-openapi-and-swagger-ui.html</loc>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/aspnet-core/the-ultimate-static-files-and-wwwroot-checklist-for-2026.html</loc>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
     <loc>https://devtoolforge.github.io/aspnet-core/advanced-output-caching-and-response-caching-techniques-for-2026-with-re.html</loc>
     <lastmod>2026-12-05</lastmod>
   </url>
