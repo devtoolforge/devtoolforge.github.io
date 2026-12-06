@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://devtoolforge.github.io/typescript/conditional-types-pitfalls-what-the-docs-don-t-tell-you.html</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/typescript/a-field-guide-to-generics.html</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/typescript/definitelytyped-anatomy-how-the-pieces-fit-together.html</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/typescript/declaration-files-for-beginners-10-things-to-master-first.html</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/typescript/module-resolution-for-desktop-developers-a-practical-introduction-with-r.html</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/typescript/15-ways-to-modernize-strict-mode-flags-faster.html</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
     <loc>https://devtoolforge.github.io/typescript/a-field-guide-to-tsgo-native-compiler.html</loc>
     <lastmod>2026-12-06</lastmod>
   </url>

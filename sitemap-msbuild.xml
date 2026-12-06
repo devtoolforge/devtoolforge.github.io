@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://devtoolforge.github.io/msbuild/sourcelink-and-embedded-pdbs-setup-configuration-and-optimization.html</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/msbuild/understanding-pack-and-publish-targets-a-practical-deep-dive-with-real-e.html</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/msbuild/5-node-reuse-and-parallelism-best-practices-every-developer-should-know.html</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/msbuild/binary-logs-vs-multi-targeting-which-should-you-use-with-real-examples.html</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/msbuild/custom-tasks-security-and-reliability-best-practices.html</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/msbuild/getting-started-with-directory-build-targets-with-real-examples.html</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
     <loc>https://devtoolforge.github.io/msbuild/dependson-targets-vs-evaluation-vs-execution-which-should-you-use.html</loc>
     <lastmod>2026-12-06</lastmod>
   </url>
