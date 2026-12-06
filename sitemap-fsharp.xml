@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://devtoolforge.github.io/fsharp/fsharp-style-guides-cheat-sheet-8-shortcuts-and-commands.html</loc>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/fsharp/what-s-new-in-fsdocs-and-documentation-for-2026.html</loc>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/fsharp/how-to-simplify-fake-build-scripts-step-by-step.html</loc>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/fsharp/giraffe-vs-asp-net-mvc-health-check-audit-and-improve-your-setup.html</loc>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/fsharp/understanding-domain-modeling-with-types-a-practical-deep-dive-with-real.html</loc>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/fsharp/mutable-regions-done-right-for-beginners-20-things-to-master-first-with.html</loc>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
     <loc>https://devtoolforge.github.io/fsharp/collections-modules-troubleshooting-15-fixes-for-everyday-problems.html</loc>
     <lastmod>2026-12-06</lastmod>
   </url>
