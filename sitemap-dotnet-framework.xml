@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://devtoolforge.github.io/dotnet-framework/debugging-staying-on-framework-safely-a-practical-approach.html</loc>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/dotnet-framework/level-up-your-net-framework-skills-with-known-migration-blockers.html</loc>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/dotnet-framework/windows-services-on-framework-cheat-sheet-7-shortcuts-and-commands.html</loc>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/dotnet-framework/understanding-visual-studio-support-matrix-a-practical-deep-dive.html</loc>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/dotnet-framework/the-smart-way-to-modernize-performance-comparisons.html</loc>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/dotnet-framework/debugging-com-interop-a-practical-approach.html</loc>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
     <loc>https://devtoolforge.github.io/dotnet-framework/32-bit-and-64-bit-considerations-troubleshooting-15-fixes-for-everyday-p.html</loc>
     <lastmod>2026-12-07</lastmod>
   </url>

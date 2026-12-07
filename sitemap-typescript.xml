@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://devtoolforge.github.io/typescript/typing-react-and-dom-events-essentials-5-tips-that-save-hours.html</loc>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/typescript/typing-promises-and-async-performance-tuning-practical-tips-that-work.html</loc>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/typescript/common-npm-package-types-mistakes-and-how-to-fix-them.html</loc>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/typescript/how-to-secure-monorepo-typescript-step-by-step.html</loc>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/typescript/advanced-jsdoc-checkjs-in-javascript-techniques-for-2026.html</loc>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/typescript/nouncheckedindexedaccess-for-desktop-developers-a-practical-introduction.html</loc>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
     <loc>https://devtoolforge.github.io/typescript/import-type-and-verbatim-troubleshooting-10-fixes-for-everyday-problems.html</loc>
     <lastmod>2026-12-07</lastmod>
   </url>
