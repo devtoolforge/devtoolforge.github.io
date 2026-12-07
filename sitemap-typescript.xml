@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://devtoolforge.github.io/typescript/type-narrowing-vs-strict-mode-flags-which-should-you-use.html</loc>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/typescript/utility-types-setup-configuration-and-optimization-with-real-examples.html</loc>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/typescript/definitelytyped-essentials-20-tips-that-save-hours-with-real-examples.html</loc>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/typescript/tsconfig-json-deep-dive-cheat-sheet-15-shortcuts-and-commands.html</loc>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/typescript/the-ultimate-tsgo-native-compiler-checklist-for-2026.html</loc>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/typescript/scaling-readonly-and-immutability-for-large-projects.html</loc>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
     <loc>https://devtoolforge.github.io/typescript/typing-react-and-dom-events-essentials-5-tips-that-save-hours.html</loc>
     <lastmod>2026-12-07</lastmod>
   </url>
