@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://devtoolforge.github.io/visual-studio-mac/workload-manager-pitfalls-what-the-docs-don-t-tell-you.html</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/visual-studio-mac/practical-maui-development-after-retirement-for-everyday-visual-studio-f.html</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/visual-studio-mac/understanding-hot-restart-for-ios-a-practical-deep-dive.html</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/visual-studio-mac/xaml-previewer-for-beginners-15-things-to-master-first.html</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/visual-studio-mac/debugging-xamarin-ios-apps-quick-reference-for-busy-developers.html</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/visual-studio-mac/getting-started-with-windows-vm-option.html</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
     <loc>https://devtoolforge.github.io/visual-studio-mac/retirement-and-support-status-from-first-steps-to-production.html</loc>
     <lastmod>2026-12-08</lastmod>
   </url>

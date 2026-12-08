@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://devtoolforge.github.io/fsharp/mutable-regions-done-right-performance-tuning-practical-tips-that-work-w.html</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/fsharp/a-field-guide-to-object-expressions-with-real-examples.html</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/fsharp/7-fsx-scripting-best-practices-every-developer-should-know.html</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/fsharp/7-ionide-setup-shortcuts-you-will-use-every-day.html</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/fsharp/fscheck-property-testing-for-beginners-20-things-to-master-first.html</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/fsharp/fable-for-frontend-cheat-sheet-5-shortcuts-and-commands.html</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
     <loc>https://devtoolforge.github.io/fsharp/giraffe-web-apps-migration-guide-move-without-breaking-anything.html</loc>
     <lastmod>2026-12-08</lastmod>
   </url>
