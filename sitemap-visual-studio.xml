@@ -1,6 +1,54 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://devtoolforge.github.io/visual-studio/exception-settings-pitfalls-what-the-docs-don-t-tell-you.html</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/visual-studio/debugging-basics-cheat-sheet-8-shortcuts-and-commands.html</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/visual-studio/how-to-simplify-command-line-builds-step-by-step-with-real-examples.html</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/visual-studio/diagnostic-tools-window-performance-tuning-practical-tips-that-work.html</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/visual-studio/level-up-your-visual-studio-skills-with-solution-performance.html</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/visual-studio/advanced-startup-projects-and-profiles-techniques-for-2026.html</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/visual-studio/solution-configurations-pitfalls-what-the-docs-don-t-tell-you.html</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/visual-studio/remote-debugging-explained-what-it-is-and-how-it-works.html</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/visual-studio/database-tools-troubleshooting-8-fixes-for-everyday-problems.html</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/visual-studio/common-refactoring-tools-mistakes-and-how-to-fix-them-with-real-examples.html</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/visual-studio/multi-monitor-layouts-for-beginners-10-things-to-master-first-with-real.html</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/visual-studio/publish-profiles-performance-tuning-practical-tips-that-work.html</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
     <loc>https://devtoolforge.github.io/visual-studio/unit-test-explorer-cheat-sheet-20-shortcuts-and-commands.html</loc>
     <lastmod>2026-12-07</lastmod>
   </url>
