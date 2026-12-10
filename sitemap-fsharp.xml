@@ -1,6 +1,54 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://devtoolforge.github.io/fsharp/12-function-composition-and-pipes-shortcuts-you-will-use-every-day.html</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/fsharp/common-type-inference-mistakes-and-how-to-fix-them.html</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/fsharp/mastering-migrating-utilities-from-csharp-from-basics-to-advanced.html</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/fsharp/fsharp-style-guides-demystified-with-real-world-examples.html</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/fsharp/what-s-new-in-fake-build-scripts-for-2026.html</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/fsharp/giraffe-vs-asp-net-mvc-performance-tuning-practical-tips-that-work.html</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/fsharp/domain-modeling-with-types-setup-configuration-and-optimization.html</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/fsharp/a-field-guide-to-mutable-regions-done-right.html</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/fsharp/inheritance-and-when-to-use-it-troubleshooting-7-fixes-for-everyday-prob.html</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/fsharp/object-expressions-anatomy-how-the-pieces-fit-together.html</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/fsharp/fantomas-formatting-demystified-with-real-world-examples.html</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/fsharp/ionide-setup-for-beginners-12-things-to-master-first.html</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
     <loc>https://devtoolforge.github.io/fsharp/a-field-guide-to-interop-with-csharp.html</loc>
     <lastmod>2026-12-09</lastmod>
   </url>
