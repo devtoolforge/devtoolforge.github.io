@@ -1,6 +1,58 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://devtoolforge.github.io/typescript/tsconfig-json-deep-dive-anatomy-how-the-pieces-fit-together.html</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/typescript/10-ways-to-debug-typing-promises-and-async-faster.html</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/typescript/npm-package-types-migration-guide-move-without-breaking-anything.html</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/typescript/getting-started-with-jsdoc-checkjs-in-javascript.html</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/typescript/level-up-your-typescript-skills-with-migrating-js-to-ts-gradually.html</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/typescript/eslint-for-typescript-a-complete-guide-for-2026.html</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/typescript/debugging-nouncheckedindexedaccess-a-practical-approach.html</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/typescript/the-ultimate-exactoptionalpropertytypes-checklist-for-2026.html</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/typescript/import-type-and-verbatim-in-typescript-setup-tips-and-workflows.html</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/typescript/declaration-emit-migration-guide-move-without-breaking-anything.html</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/typescript/ts-node-tsx-and-runners-anatomy-how-the-pieces-fit-together.html</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/typescript/decorators-vs-mapped-types-which-should-you-use.html</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/typescript/discriminated-unions-in-typescript-setup-tips-and-workflows.html</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
     <loc>https://devtoolforge.github.io/typescript/type-narrowing-health-check-audit-and-improve-your-setup-with-real-examp.html</loc>
     <lastmod>2026-12-11</lastmod>
   </url>

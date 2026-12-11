@@ -1,6 +1,54 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://devtoolforge.github.io/dotnet/10-health-checks-shortcuts-you-will-use-every-day.html</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/dotnet/nullable-reference-types-troubleshooting-8-fixes-for-everyday-problems.html</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/dotnet/scaling-source-generators-for-large-projects-in-net.html</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/dotnet/fix-it-fast-a-xunit-testing-patterns-error-handbook-with-real-examples.html</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/dotnet/20-side-by-side-runtimes-shortcuts-you-will-use-every-day.html</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/dotnet/scaling-garbage-collection-modes-for-large-projects.html</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/dotnet/cancellation-tokens-for-desktop-developers-a-practical-introduction.html</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/dotnet/15-iasyncenumerable-streams-best-practices-every-developer-should-know.html</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/dotnet/async-and-await-patterns-workflow-organize-build-ship.html</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/dotnet/rids-and-cross-compilation-quick-reference-for-busy-developers.html</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/dotnet/7-self-contained-vs-framework-dependent-best-practices-every-developer-s.html</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/dotnet/assembly-trimming-essentials-15-tips-that-save-hours.html</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
     <loc>https://devtoolforge.github.io/dotnet/native-aot-publishing-anatomy-how-the-pieces-fit-together-with-real-exam.html</loc>
     <lastmod>2026-12-11</lastmod>
   </url>
