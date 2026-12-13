@@ -1,6 +1,58 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://devtoolforge.github.io/visual-studio-mac/8-debugger-tips-on-mac-shortcuts-you-will-use-every-day.html</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/visual-studio-mac/understanding-licensing-after-retirement-a-practical-deep-dive.html</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/visual-studio-mac/command-line-builds-on-mac-explained-what-it-is-and-how-it-works.html</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/visual-studio-mac/level-up-your-visual-studio-for-mac-skills-with-cloning-to-a-windows-mac.html</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/visual-studio-mac/solution-migration-checklist-for-students-a-practical-introduction.html</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/visual-studio-mac/android-emulator-management-migration-guide-move-without-breaking-anythi.html</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/visual-studio-mac/entity-framework-tooling-for-enterprise-teams-a-practical-introduction.html</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/visual-studio-mac/updater-channels-performance-tuning-practical-tips-that-work.html</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/visual-studio-mac/git-integration-on-mac-explained-what-it-is-and-how-it-works.html</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/visual-studio-mac/10-ways-to-learn-hot-restart-for-ios-faster.html</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/visual-studio-mac/level-up-your-visual-studio-for-mac-skills-with-xaml-previewer.html</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/visual-studio-mac/12-macos-and-mac-catalyst-projects-best-practices-every-developer-should.html</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/visual-studio-mac/ios-simulator-management-demystified-with-real-world-examples.html</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
     <loc>https://devtoolforge.github.io/visual-studio-mac/debugging-xamarin-ios-apps-cheat-sheet-10-shortcuts-and-commands.html</loc>
     <lastmod>2026-12-12</lastmod>
   </url>

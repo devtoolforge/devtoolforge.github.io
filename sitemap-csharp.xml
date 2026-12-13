@@ -1,6 +1,54 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://devtoolforge.github.io/csharp/fix-it-fast-a-collection-expressions-error-handbook.html</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/7-the-field-keyword-shortcuts-you-will-use-every-day.html</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/extension-members-migration-guide-move-without-breaking-anything.html</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/getting-started-with-top-level-statements-with-real-examples.html</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/file-scoped-namespaces-pitfalls-what-the-docs-don-t-tell-you.html</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/automating-required-members-tools-scripts-and-workflows.html</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/init-only-setters-health-check-audit-and-improve-your-setup.html</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/nullable-reference-types-demystified-with-real-world-examples-in-c.html</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/switch-expressions-essentials-7-tips-that-save-hours.html</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/primary-constructors-performance-tuning-practical-tips-that-work.html</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/scaling-records-for-large-projects-in-c.html</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/migrating-language-versions-security-and-reliability-best-practices.html</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
     <loc>https://devtoolforge.github.io/csharp/debugging-operator-overloading-wisely-a-practical-approach.html</loc>
     <lastmod>2026-12-12</lastmod>
   </url>

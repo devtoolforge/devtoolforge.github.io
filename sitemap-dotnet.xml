@@ -1,6 +1,54 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://devtoolforge.github.io/dotnet/dotnet-local-tools-workflow-organize-build-ship.html</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/dotnet/dotnet-cli-essentials-setup-configuration-and-optimization-with-real-exa.html</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/dotnet/roll-forward-behavior-workflow-organize-build-ship.html</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/dotnet/garbage-collection-modes-essentials-7-tips-that-save-hours-with-real-exa.html</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/dotnet/7-ways-to-simplify-cancellation-tokens-faster.html</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/dotnet/the-ultimate-iasyncenumerable-streams-checklist-for-2026.html</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/dotnet/span-and-memory-types-a-complete-guide-for-2026.html</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/dotnet/rids-and-cross-compilation-a-complete-guide-for-2026.html</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/dotnet/self-contained-vs-framework-dependent-cheat-sheet-20-shortcuts-and-comma.html</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/dotnet/assembly-trimming-workflow-organize-build-ship.html</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/dotnet/native-aot-publishing-a-complete-guide-for-2026.html</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/dotnet/grpc-services-troubleshooting-10-fixes-for-everyday-problems.html</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
     <loc>https://devtoolforge.github.io/dotnet/minimal-apis-essentials-12-tips-that-save-hours.html</loc>
     <lastmod>2026-12-12</lastmod>
   </url>
