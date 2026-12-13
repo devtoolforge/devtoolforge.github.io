@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://devtoolforge.github.io/csharp/attributes-and-reflection-explained-what-it-is-and-how-it-works.html</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/source-generators-security-and-reliability-best-practices-with-real-exam.html</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/debugging-generics-and-constraints-a-practical-approach.html</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/mastering-linq-best-practices-from-basics-to-advanced.html</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/iasyncenumerable-quick-reference-for-busy-developers-with-real-examples.html</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/7-ways-to-modernize-params-collections-faster-with-real-examples.html</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
     <loc>https://devtoolforge.github.io/csharp/fix-it-fast-a-collection-expressions-error-handbook.html</loc>
     <lastmod>2026-12-13</lastmod>
   </url>
