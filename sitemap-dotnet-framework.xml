@@ -1,6 +1,58 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://devtoolforge.github.io/dotnet-framework/com-interop-pitfalls-what-the-docs-don-t-tell-you.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/dotnet-framework/debugging-32-bit-and-64-bit-considerations-a-practical-approach.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/dotnet-framework/targeting-and-developer-packs-from-first-steps-to-production-with-real-e.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/dotnet-framework/msbuild-on-framework-projects-quick-reference-for-busy-developers.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/dotnet-framework/ef6-vs-ef-core-vs-binding-redirects-which-should-you-use.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/dotnet-framework/packages-config-vs-packagereference-for-busy-developers-a-practical-intr.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/dotnet-framework/5-the-gac-shortcuts-you-will-use-every-day.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/dotnet-framework/a-field-guide-to-wcf-and-corewcf.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/dotnet-framework/15-winforms-on-modern-dotnet-shortcuts-you-will-use-every-day.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/dotnet-framework/getting-started-with-windows-compatibility-pack.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/dotnet-framework/how-to-debug-4-8-1-and-support-status-step-by-step.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/dotnet-framework/testing-legacy-migrations-setup-configuration-and-optimization.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/dotnet-framework/license-and-lifecycle-tracking-troubleshooting-5-fixes-for-everyday-prob.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
     <loc>https://devtoolforge.github.io/dotnet-framework/staying-on-framework-safely-workflow-organize-build-ship.html</loc>
     <lastmod>2026-12-13</lastmod>
   </url>

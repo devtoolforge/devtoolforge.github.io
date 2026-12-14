@@ -1,6 +1,54 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://devtoolforge.github.io/dotnet/garbage-collection-modes-a-complete-guide-for-2026.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/dotnet/async-and-await-patterns-a-complete-guide-for-2026-with-real-examples.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/dotnet/a-field-guide-to-span-and-memory-types.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/dotnet/self-contained-vs-framework-dependent-from-first-steps-to-production.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/dotnet/advanced-assembly-trimming-techniques-for-2026.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/dotnet/native-aot-publishing-setup-configuration-and-optimization.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/dotnet/grpc-services-performance-tuning-practical-tips-that-work.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/dotnet/common-ef-core-fundamentals-mistakes-and-how-to-fix-them-with-real-examp.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/dotnet/level-up-your-net-skills-with-the-options-pattern-with-real-examples.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/dotnet/configuration-providers-security-and-reliability-best-practices.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/dotnet/7-dependency-injection-basics-best-practices-every-developer-should-know.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/dotnet/the-smart-way-to-debug-central-package-management.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
     <loc>https://devtoolforge.github.io/dotnet/version-pinning-and-rollbacks-troubleshooting-12-fixes-for-everyday-prob.html</loc>
     <lastmod>2026-12-13</lastmod>
   </url>

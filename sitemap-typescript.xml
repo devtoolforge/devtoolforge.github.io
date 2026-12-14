@@ -1,6 +1,54 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://devtoolforge.github.io/typescript/scaling-jsdoc-checkjs-in-javascript-for-large-projects.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/typescript/fix-it-fast-a-eslint-for-typescript-error-handbook-with-real-examples.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/typescript/level-up-your-typescript-skills-with-nouncheckedindexedaccess.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/typescript/exactoptionalpropertytypes-essentials-20-tips-that-save-hours.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/typescript/project-references-in-typescript-setup-tips-and-workflows-with-real-exam.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/typescript/ts-node-tsx-and-runners-troubleshooting-7-fixes-for-everyday-problems.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/typescript/20-ways-to-debug-runtime-validation-with-zod-faster.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/typescript/decorators-the-missing-manual.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/typescript/enums-vs-const-objects-vs-monorepo-typescript-which-should-you-use.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/typescript/understanding-unknown-vs-any-a-practical-deep-dive.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/typescript/discriminated-unions-explained-what-it-is-and-how-it-works-with-real-exa.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/typescript/the-smart-way-to-troubleshoot-utility-types.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
     <loc>https://devtoolforge.github.io/typescript/conditional-types-cheat-sheet-10-shortcuts-and-commands.html</loc>
     <lastmod>2026-12-13</lastmod>
   </url>
