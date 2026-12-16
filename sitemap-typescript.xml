@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://devtoolforge.github.io/typescript/type-narrowing-troubleshooting-20-fixes-for-everyday-problems.html</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/typescript/template-literal-types-essentials-20-tips-that-save-hours.html</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/typescript/mapped-types-cheat-sheet-8-shortcuts-and-commands.html</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/typescript/definitelytyped-troubleshooting-10-fixes-for-everyday-problems.html</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/typescript/what-s-new-in-module-resolution-for-2026.html</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/typescript/strict-mode-flags-troubleshooting-5-fixes-for-everyday-problems.html</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
     <loc>https://devtoolforge.github.io/typescript/tsgo-native-compiler-in-typescript-setup-tips-and-workflows.html</loc>
     <lastmod>2026-12-16</lastmod>
   </url>
