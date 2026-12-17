@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://devtoolforge.github.io/csharp/default-interface-methods-in-c-setup-tips-and-workflows-with-real-exampl.html</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/generics-and-constraints-demystified-with-real-world-examples.html</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/what-s-new-in-async-await-done-right-for-2026.html</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/params-collections-cheat-sheet-10-shortcuts-and-commands.html</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/global-usings-performance-tuning-practical-tips-that-work.html</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/records-for-beginners-15-things-to-master-first-in-c.html</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
     <loc>https://devtoolforge.github.io/csharp/a-field-guide-to-migrating-language-versions.html</loc>
     <lastmod>2026-12-17</lastmod>
   </url>
