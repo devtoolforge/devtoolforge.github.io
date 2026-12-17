@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://devtoolforge.github.io/typescript/common-unknown-vs-any-mistakes-and-how-to-fix-them-with-real-examples.html</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/typescript/what-s-new-in-discriminated-unions-for-2026-in-typescript.html</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/typescript/what-s-new-in-utility-types-for-2026.html</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/typescript/getting-started-with-mapped-types-with-real-examples.html</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/typescript/tsconfig-json-deep-dive-demystified-with-real-world-examples.html</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/typescript/common-tsgo-native-compiler-mistakes-and-how-to-fix-them.html</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
     <loc>https://devtoolforge.github.io/typescript/compiler-performance-pitfalls-what-the-docs-don-t-tell-you.html</loc>
     <lastmod>2026-12-17</lastmod>
   </url>
