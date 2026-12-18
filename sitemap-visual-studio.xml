@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://devtoolforge.github.io/visual-studio/command-line-builds-essentials-7-tips-that-save-hours.html</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/visual-studio/15-diagnostic-tools-window-shortcuts-you-will-use-every-day.html</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/visual-studio/how-to-debug-code-analysis-step-by-step.html</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/visual-studio/a-field-guide-to-accessibility-features.html</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/visual-studio/scaling-build-customization-basics-for-large-projects.html</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/visual-studio/how-to-secure-solution-configurations-step-by-step.html</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
     <loc>https://devtoolforge.github.io/visual-studio/automating-project-templates-and-scaffolding-tools-scripts-and-workflows.html</loc>
     <lastmod>2026-12-18</lastmod>
   </url>
