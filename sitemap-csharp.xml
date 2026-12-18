@@ -1,6 +1,34 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://devtoolforge.github.io/csharp/required-members-for-beginners-10-things-to-master-first.html</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/init-only-setters-the-missing-manual.html</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/how-to-modernize-switch-expressions-step-by-step-with-real-examples.html</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/primary-constructors-for-solo-developers-a-practical-introduction.html</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/records-for-beginners-12-things-to-master-first.html</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/migrating-language-versions-workflow-organize-build-ship.html</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/how-to-debug-interpolated-string-handlers-step-by-step.html</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
     <loc>https://devtoolforge.github.io/csharp/dynamic-vs-object-for-beginners-7-things-to-master-first.html</loc>
     <lastmod>2026-12-18</lastmod>
   </url>
