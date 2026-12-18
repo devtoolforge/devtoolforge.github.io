@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://devtoolforge.github.io/typescript/debugging-npm-package-types-a-practical-approach.html</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/typescript/15-migrating-js-to-ts-gradually-shortcuts-you-will-use-every-day.html</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/typescript/20-eslint-for-typescript-shortcuts-you-will-use-every-day.html</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/typescript/the-ultimate-nouncheckedindexedaccess-checklist-for-2026.html</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/typescript/what-s-new-in-exactoptionalpropertytypes-for-2026-with-real-examples.html</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/typescript/import-type-and-verbatim-essentials-12-tips-that-save-hours.html</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
     <loc>https://devtoolforge.github.io/typescript/incremental-builds-for-busy-developers-a-practical-introduction.html</loc>
     <lastmod>2026-12-18</lastmod>
   </url>
