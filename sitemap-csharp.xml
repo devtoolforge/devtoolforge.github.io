@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://devtoolforge.github.io/csharp/records-performance-tuning-practical-tips-that-work.html</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/automating-operator-overloading-wisely-tools-scripts-and-workflows.html</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/interpolated-string-handlers-for-beginners-10-things-to-master-first.html</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/nameof-and-expressions-migration-guide-move-without-breaking-anything.html</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/channels-for-pipelines-quick-reference-for-busy-developers.html</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/how-to-optimize-threading-and-locks-step-by-step.html</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
     <loc>https://devtoolforge.github.io/csharp/getting-started-with-ref-struct-and-readonly-struct.html</loc>
     <lastmod>2026-12-19</lastmod>
   </url>
