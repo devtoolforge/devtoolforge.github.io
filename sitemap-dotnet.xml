@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://devtoolforge.github.io/dotnet/getting-started-with-garbage-collection-modes.html</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/dotnet/advanced-cancellation-tokens-techniques-for-2026.html</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/dotnet/iasyncenumerable-streams-vs-benchmarking-with-benchmarkdotnet-which-shou.html</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/dotnet/5-ways-to-automate-async-and-await-patterns-faster.html</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/dotnet/12-ways-to-simplify-span-and-memory-types-faster.html</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/dotnet/scaling-self-contained-vs-framework-dependent-for-large-projects.html</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
     <loc>https://devtoolforge.github.io/dotnet/fix-it-fast-a-single-file-publish-error-handbook.html</loc>
     <lastmod>2026-12-19</lastmod>
   </url>
