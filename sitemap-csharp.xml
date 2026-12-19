@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://devtoolforge.github.io/csharp/7-ways-to-debug-linq-best-practices-faster.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/10-iasyncenumerable-best-practices-every-developer-should-know.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/getting-started-with-async-await-done-right.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/practical-spans-in-practice-for-everyday-c-work.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/automating-collection-expressions-tools-scripts-and-workflows.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/understanding-the-field-keyword-a-practical-deep-dive.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
     <loc>https://devtoolforge.github.io/csharp/scaling-top-level-statements-for-large-projects-with-real-examples.html</loc>
     <lastmod>2026-12-19</lastmod>
   </url>
