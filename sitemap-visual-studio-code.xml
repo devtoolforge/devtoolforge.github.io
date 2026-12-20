@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://devtoolforge.github.io/visual-studio-code/wsl-integration-performance-tuning-practical-tips-that-work.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/visual-studio-code/dev-containers-essentials-5-tips-that-save-hours.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/visual-studio-code/common-remote-ssh-mistakes-and-how-to-fix-them.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/visual-studio-code/understanding-logpoints-a-practical-deep-dive.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/visual-studio-code/how-to-set-up-tasks-json-step-by-step.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/visual-studio-code/what-s-new-in-the-integrated-terminal-for-2026-with-real-examples.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
     <loc>https://devtoolforge.github.io/visual-studio-code/emmet-performance-tuning-practical-tips-that-work.html</loc>
     <lastmod>2026-12-20</lastmod>
   </url>
