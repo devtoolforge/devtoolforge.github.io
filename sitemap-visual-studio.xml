@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://devtoolforge.github.io/visual-studio/intellicode-for-busy-developers-a-practical-introduction.html</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/visual-studio/level-up-your-visual-studio-skills-with-memory-snapshots.html</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/visual-studio/what-s-new-in-peek-definition-for-2026.html</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/visual-studio/find-in-files-and-go-to-performance-tuning-practical-tips-that-work.html</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/visual-studio/git-tooling-cheat-sheet-10-shortcuts-and-commands.html</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/visual-studio/automating-code-cleanup-tools-scripts-and-workflows.html</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
     <loc>https://devtoolforge.github.io/visual-studio/editorconfig-for-desktop-developers-a-practical-introduction.html</loc>
     <lastmod>2026-12-20</lastmod>
   </url>
