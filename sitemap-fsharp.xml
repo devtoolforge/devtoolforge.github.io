@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://devtoolforge.github.io/fsharp/type-providers-pitfalls-what-the-docs-don-t-tell-you.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/fsharp/async-workflows-essentials-12-tips-that-save-hours.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/fsharp/active-patterns-cheat-sheet-8-shortcuts-and-commands.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/fsharp/type-inference-in-f-setup-tips-and-workflows.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/fsharp/fsharp-style-guides-cheat-sheet-20-shortcuts-and-commands.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/fsharp/fake-build-scripts-security-and-reliability-best-practices.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
     <loc>https://devtoolforge.github.io/fsharp/domain-modeling-with-types-for-beginners-5-things-to-master-first.html</loc>
     <lastmod>2026-12-20</lastmod>
   </url>
