@@ -1,6 +1,54 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://devtoolforge.github.io/dotnet-framework/20-runtime-repair-shortcuts-you-will-use-every-day.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/dotnet-framework/understanding-targeting-and-developer-packs-a-practical-deep-dive.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/dotnet-framework/advanced-ef6-vs-ef-core-techniques-for-2026.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/dotnet-framework/packages-config-vs-packagereference-explained-what-it-is-and-how-it-work.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/dotnet-framework/common-strong-naming-mistakes-and-how-to-fix-them.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/dotnet-framework/the-gac-security-and-reliability-best-practices-with-real-examples.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/dotnet-framework/machine-config-and-server-settings-demystified-with-real-world-examples.html</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/dotnet-framework/windows-workflow-foundation-reality-troubleshooting-5-fixes-for-everyday.html</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/dotnet-framework/understanding-winforms-on-modern-dotnet-a-practical-deep-dive.html</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/dotnet-framework/15-windows-compatibility-pack-shortcuts-you-will-use-every-day.html</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/dotnet-framework/7-ways-to-set-up-migration-assessment-faster.html</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/dotnet-framework/modern-net-vs-framework-for-busy-developers-a-practical-introduction.html</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
     <loc>https://devtoolforge.github.io/dotnet-framework/how-to-standardize-license-and-lifecycle-tracking-step-by-step.html</loc>
     <lastmod>2026-12-21</lastmod>
   </url>
