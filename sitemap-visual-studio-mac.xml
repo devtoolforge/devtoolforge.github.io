@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://devtoolforge.github.io/visual-studio-mac/keeping-legacy-solutions-compiling-for-small-teams-a-practical-introduct.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/visual-studio-mac/documentation-and-archived-docs-the-missing-manual.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/visual-studio-mac/clean-uninstall-explained-what-it-is-and-how-it-works.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/visual-studio-mac/performance-on-apple-silicon-troubleshooting-10-fixes-for-everyday-probl.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/visual-studio-mac/source-control-workflows-migration-guide-move-without-breaking-anything.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/visual-studio-mac/debugger-tips-on-mac-migration-guide-move-without-breaking-anything.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
     <loc>https://devtoolforge.github.io/visual-studio-mac/advanced-command-line-builds-on-mac-techniques-for-2026-with-real-exampl.html</loc>
     <lastmod>2026-12-22</lastmod>
   </url>
