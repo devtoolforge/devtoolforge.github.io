@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://devtoolforge.github.io/fsharp/function-composition-and-pipes-for-enterprise-teams-a-practical-introduc.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/fsharp/pattern-matching-in-f-setup-tips-and-workflows.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/fsharp/immutability-by-default-cheat-sheet-7-shortcuts-and-commands.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/fsharp/mastering-fsharp-style-guides-from-basics-to-advanced.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/fsharp/domain-modeling-with-types-quick-reference-for-busy-developers-with-real.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/fsharp/getting-started-with-object-expressions.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
     <loc>https://devtoolforge.github.io/fsharp/the-smart-way-to-simplify-collections-modules.html</loc>
     <lastmod>2026-12-22</lastmod>
   </url>
