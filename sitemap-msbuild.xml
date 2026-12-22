@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://devtoolforge.github.io/msbuild/automating-custom-tasks-tools-scripts-and-workflows-with-real-examples.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/msbuild/15-ways-to-modernize-sdk-style-imports-faster.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/msbuild/understanding-dependson-targets-a-practical-deep-dive.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/msbuild/getting-started-with-beforetargets-and-aftertargets.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/msbuild/incremental-builds-for-web-developers-a-practical-introduction-in-msbuil.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/msbuild/common-item-transforms-and-batching-mistakes-and-how-to-fix-them.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
     <loc>https://devtoolforge.github.io/msbuild/the-smart-way-to-master-evaluation-vs-execution.html</loc>
     <lastmod>2026-12-22</lastmod>
   </url>
