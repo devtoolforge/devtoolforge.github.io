@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://devtoolforge.github.io/csharp/default-interface-methods-pitfalls-what-the-docs-don-t-tell-you.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/how-to-simplify-delegates-events-and-lambdas-step-by-step.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/12-attributes-and-reflection-shortcuts-you-will-use-every-day.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/source-generators-the-missing-manual-in-c.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/generics-and-constraints-for-beginners-20-things-to-master-first-with-re.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/practical-async-await-done-right-for-everyday-c-work.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
     <loc>https://devtoolforge.github.io/csharp/level-up-your-c-skills-with-spans-in-practice.html</loc>
     <lastmod>2026-12-23</lastmod>
   </url>
