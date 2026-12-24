@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://devtoolforge.github.io/visual-studio/intellicode-explained-what-it-is-and-how-it-works.html</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/visual-studio/20-peek-definition-shortcuts-you-will-use-every-day.html</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/visual-studio/the-smart-way-to-secure-find-in-files-and-go-to.html</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/visual-studio/fix-it-fast-a-keyboard-shortcuts-error-handbook.html</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/visual-studio/git-tooling-pitfalls-what-the-docs-don-t-tell-you.html</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/visual-studio/debugging-code-cleanup-a-practical-approach.html</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
     <loc>https://devtoolforge.github.io/visual-studio/the-ultimate-editorconfig-checklist-for-2026.html</loc>
     <lastmod>2026-12-24</lastmod>
   </url>

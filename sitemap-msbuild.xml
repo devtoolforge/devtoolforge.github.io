@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://devtoolforge.github.io/msbuild/20-ways-to-troubleshoot-sourcelink-and-embedded-pdbs-faster.html</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/msbuild/continuousintegrationbuild-property-troubleshooting-8-fixes-for-everyday.html</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/msbuild/restore-targets-troubleshooting-15-fixes-for-everyday-problems.html</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/msbuild/fix-it-fast-a-design-time-builds-error-handbook.html</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/msbuild/binary-logs-troubleshooting-15-fixes-for-everyday-problems.html</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/msbuild/fix-it-fast-a-directory-build-targets-error-handbook-with-real-examples.html</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
     <loc>https://devtoolforge.github.io/msbuild/dependson-targets-a-complete-guide-for-2026-with-real-examples.html</loc>
     <lastmod>2026-12-24</lastmod>
   </url>
