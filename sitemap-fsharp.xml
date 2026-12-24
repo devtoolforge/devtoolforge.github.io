@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://devtoolforge.github.io/fsharp/function-composition-and-pipes-performance-tuning-practical-tips-that-wo.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/fsharp/automating-type-inference-tools-scripts-and-workflows.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/fsharp/migrating-utilities-from-csharp-the-missing-manual.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/fsharp/fsharp-style-guides-quick-reference-for-busy-developers-with-real-exampl.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/fsharp/giraffe-vs-asp-net-mvc-a-complete-guide-for-2026.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/fsharp/domain-modeling-with-types-for-students-a-practical-introduction.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
     <loc>https://devtoolforge.github.io/fsharp/the-smart-way-to-set-up-inheritance-and-when-to-use-it.html</loc>
     <lastmod>2026-12-24</lastmod>
   </url>
