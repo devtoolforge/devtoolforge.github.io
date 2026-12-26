@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://devtoolforge.github.io/dotnet/native-aot-publishing-migration-guide-move-without-breaking-anything-wit.html</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/dotnet/minimal-apis-security-and-reliability-best-practices.html</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/dotnet/fix-it-fast-a-configuration-providers-error-handbook.html</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/dotnet/hosted-services-and-background-workers-for-beginners-15-things-to-master.html</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/dotnet/dependency-injection-basics-a-complete-guide-for-2026.html</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/dotnet/sdk-style-project-files-health-check-audit-and-improve-your-setup.html</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
     <loc>https://devtoolforge.github.io/dotnet/12-global-json-best-practices-every-developer-should-know.html</loc>
     <lastmod>2026-12-26</lastmod>
   </url>
