@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://devtoolforge.github.io/visual-studio/the-smart-way-to-learn-find-in-files-and-go-to.html</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/visual-studio/7-solution-explorer-filters-shortcuts-you-will-use-every-day-with-real-e.html</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/visual-studio/pull-requests-in-the-ide-for-beginners-7-things-to-master-first.html</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/visual-studio/code-cleanup-workflow-organize-build-ship.html</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/visual-studio/workload-management-for-enterprise-teams-a-practical-introduction.html</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/visual-studio/data-tips-and-watch-windows-for-small-teams-a-practical-introduction.html</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
     <loc>https://devtoolforge.github.io/visual-studio/breakpoints-essentials-8-tips-that-save-hours.html</loc>
     <lastmod>2026-12-26</lastmod>
   </url>
