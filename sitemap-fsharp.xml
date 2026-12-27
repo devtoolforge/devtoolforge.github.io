@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://devtoolforge.github.io/fsharp/async-workflows-performance-tuning-practical-tips-that-work.html</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/fsharp/scaling-active-patterns-for-large-projects.html</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/fsharp/records-performance-tuning-practical-tips-that-work-in-f.html</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/fsharp/modules-and-organization-demystified-with-real-world-examples.html</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/fsharp/results-over-exceptions-from-first-steps-to-production-with-real-example.html</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/fsharp/10-ways-to-debug-discriminated-unions-faster.html</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
     <loc>https://devtoolforge.github.io/fsharp/migrating-utilities-from-csharp-in-f-setup-tips-and-workflows.html</loc>
     <lastmod>2026-12-27</lastmod>
   </url>
