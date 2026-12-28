@@ -1,6 +1,54 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://devtoolforge.github.io/csharp/delegates-events-and-lambdas-cheat-sheet-12-shortcuts-and-commands.html</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/generics-and-constraints-the-missing-manual-with-real-examples.html</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/linq-best-practices-security-and-reliability-best-practices.html</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/async-await-done-right-for-beginners-10-things-to-master-first.html</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/a-field-guide-to-spans-in-practice.html</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/params-collections-cheat-sheet-5-shortcuts-and-commands.html</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/top-level-statements-essentials-12-tips-that-save-hours.html</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/global-usings-quick-reference-for-busy-developers.html</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/fix-it-fast-a-init-only-setters-error-handbook.html</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/level-up-your-c-skills-with-records.html</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/operator-overloading-wisely-from-first-steps-to-production-with-real-exa.html</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/interpolated-string-handlers-for-beginners-5-things-to-master-first-with.html</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
     <loc>https://devtoolforge.github.io/csharp/dynamic-vs-object-migration-guide-move-without-breaking-anything.html</loc>
     <lastmod>2026-12-28</lastmod>
   </url>
