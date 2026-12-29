@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://devtoolforge.github.io/aspnet-core/the-smart-way-to-debug-dockerizing-web-apps.html</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/aspnet-core/the-ultimate-hosting-behind-iis-or-nginx-checklist-for-2026.html</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/aspnet-core/https-and-hsts-workflow-organize-build-ship.html</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/aspnet-core/the-ultimate-anti-forgery-protection-checklist-for-2026-with-real-exampl.html</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/aspnet-core/what-s-new-in-tag-helpers-and-view-components-for-2026.html</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/aspnet-core/api-versioning-vs-di-lifetimes-in-web-apps-which-should-you-use.html</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
     <loc>https://devtoolforge.github.io/aspnet-core/the-smart-way-to-modernize-health-checks-with-real-examples.html</loc>
     <lastmod>2026-12-29</lastmod>
   </url>
