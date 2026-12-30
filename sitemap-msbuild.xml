@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://devtoolforge.github.io/msbuild/design-time-builds-for-beginners-a-practical-introduction.html</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/msbuild/common-node-reuse-and-parallelism-mistakes-and-how-to-fix-them.html</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/msbuild/the-smart-way-to-speed-up-binary-logs.html</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/msbuild/inline-tasks-anatomy-how-the-pieces-fit-together.html</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/msbuild/custom-tasks-troubleshooting-8-fixes-for-everyday-problems.html</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/msbuild/beforetargets-and-aftertargets-cheat-sheet-7-shortcuts-and-commands.html</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
     <loc>https://devtoolforge.github.io/msbuild/incremental-builds-performance-tuning-practical-tips-that-work-in-msbuil.html</loc>
     <lastmod>2026-12-30</lastmod>
   </url>
