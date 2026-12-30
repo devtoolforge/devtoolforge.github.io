@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://devtoolforge.github.io/typescript/strict-mode-flags-setup-configuration-and-optimization.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/typescript/tsconfig-json-deep-dive-from-first-steps-to-production-with-real-example.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/typescript/5-ways-to-optimize-readonly-and-immutability-faster.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/typescript/15-ways-to-secure-eslint-for-typescript-faster.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/typescript/nouncheckedindexedaccess-from-first-steps-to-production.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/typescript/import-type-and-verbatim-for-busy-developers-a-practical-introduction.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
     <loc>https://devtoolforge.github.io/typescript/the-smart-way-to-secure-declaration-emit.html</loc>
     <lastmod>2026-12-30</lastmod>
   </url>
