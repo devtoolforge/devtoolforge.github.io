@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://devtoolforge.github.io/csharp/interpolated-string-handlers-setup-configuration-and-optimization.html</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/level-up-your-c-skills-with-dynamic-vs-object.html</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/15-ways-to-modernize-nameof-and-expressions-faster.html</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/exception-handling-strategy-the-missing-manual-with-real-examples.html</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/how-to-set-up-task-scheduling-patterns-step-by-step.html</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/idisposable-and-using-cheat-sheet-12-shortcuts-and-commands.html</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
     <loc>https://devtoolforge.github.io/csharp/structs-vs-classes-the-missing-manual.html</loc>
     <lastmod>2026-12-31</lastmod>
   </url>
