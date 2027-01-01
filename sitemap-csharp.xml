@@ -1,6 +1,58 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://devtoolforge.github.io/csharp/15-ways-to-troubleshoot-migrating-language-versions-faster.html</loc>
+    <lastmod>2027-01-02</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/string-handling-for-beginners-8-things-to-master-first.html</loc>
+    <lastmod>2027-01-02</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/advanced-attributes-and-reflection-techniques-for-2026.html</loc>
+    <lastmod>2027-01-02</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/the-smart-way-to-debug-spans-in-practice.html</loc>
+    <lastmod>2027-01-02</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/what-s-new-in-params-collections-for-2026.html</loc>
+    <lastmod>2027-01-02</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/collection-expressions-for-beginners-8-things-to-master-first.html</loc>
+    <lastmod>2027-01-02</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/file-scoped-namespaces-health-check-audit-and-improve-your-setup.html</loc>
+    <lastmod>2027-01-02</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/understanding-init-only-setters-a-practical-deep-dive.html</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/nullable-reference-types-essentials-15-tips-that-save-hours-in-c.html</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/pattern-matching-troubleshooting-15-fixes-for-everyday-problems-in-c.html</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/mastering-records-from-basics-to-advanced-in-c.html</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/5-migrating-language-versions-shortcuts-you-will-use-every-day.html</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/csharp/understanding-operator-overloading-wisely-a-practical-deep-dive.html</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
     <loc>https://devtoolforge.github.io/csharp/pattern-based-using-and-disposal-troubleshooting-8-fixes-for-everyday-pr.html</loc>
     <lastmod>2027-01-01</lastmod>
   </url>
