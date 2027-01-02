@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://devtoolforge.github.io/aspnet-core/common-health-checks-mistakes-and-how-to-fix-them-in-asp-net-core.html</loc>
+    <lastmod>2027-01-02</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/aspnet-core/15-ways-to-speed-up-error-handling-and-problem-details-faster.html</loc>
+    <lastmod>2027-01-02</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/aspnet-core/cors-for-students-a-practical-introduction.html</loc>
+    <lastmod>2027-01-02</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/aspnet-core/jwt-authentication-for-web-developers-a-practical-introduction.html</loc>
+    <lastmod>2027-01-02</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/aspnet-core/automating-configuration-per-environment-tools-scripts-and-workflows.html</loc>
+    <lastmod>2027-01-02</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/aspnet-core/di-lifetimes-in-web-apps-for-beginners-12-things-to-master-first.html</loc>
+    <lastmod>2027-01-02</lastmod>
+  </url>
+  <url>
     <loc>https://devtoolforge.github.io/aspnet-core/model-binding-quick-reference-for-busy-developers.html</loc>
     <lastmod>2027-01-02</lastmod>
   </url>
