@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://devtoolforge.github.io/msbuild/building-legacy-projects-security-and-reliability-best-practices.html</loc>
+    <lastmod>2027-01-02</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/msbuild/how-to-simplify-msbuild-in-ci-pipelines-step-by-step.html</loc>
+    <lastmod>2027-01-02</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/msbuild/the-smart-way-to-learn-multi-targeting.html</loc>
+    <lastmod>2027-01-02</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/msbuild/design-time-builds-troubleshooting-8-fixes-for-everyday-problems.html</loc>
+    <lastmod>2027-01-02</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/msbuild/how-to-standardize-verbosity-and-logs-step-by-step.html</loc>
+    <lastmod>2027-01-02</lastmod>
+  </url>
+  <url>
+    <loc>https://devtoolforge.github.io/msbuild/fix-it-fast-a-preprocessed-projects-error-handbook.html</loc>
+    <lastmod>2027-01-02</lastmod>
+  </url>
+  <url>
     <loc>https://devtoolforge.github.io/msbuild/the-smart-way-to-debug-binary-logs.html</loc>
     <lastmod>2027-01-02</lastmod>
   </url>
